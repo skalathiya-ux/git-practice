@@ -6,7 +6,12 @@ body {
 }
 
 button {
-git branch --unset-upstream
-git push -u origin mainb  font-size: 16px;
+  padding: 12px 25px;
+  font-size: 18px;
+  background-color: #4CAF50; /* green button */
+  color: white;
+  border: none;
+  border-radius: 5px;
   cursor: pointer;
 }
+
